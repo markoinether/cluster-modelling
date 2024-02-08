@@ -75,9 +75,9 @@ def count_controlled_clusters(attacker_val_shares, cluster_size, threshold_size)
 cluster_size = 16
 threshold_size = 11
 TVL_in_eth = 150_000
-validators = int(150_000 / 32)
+validators = int(TVL_in_eth / 32)
 val_shares_all = int(cluster_size * validators)  # Range of numbers
-attacker_controlled_ratio = 0.87
+attacker_controlled_ratio = 0.72
 val_shares_sample = int(
     val_shares_all * attacker_controlled_ratio
 )  # Number of numbers to pick
