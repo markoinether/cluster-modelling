@@ -97,6 +97,11 @@ controlled_clusters = count_controlled_clusters(
 
 num_of_validators = val_shares_all / cluster_size
 
+######
+single_val_attacker_relative = val_shares_sample / val_shares_all
+val_clusters_attacker_relative = controlled_clusters / num_of_validators
+
+######
 
 print("cluster_size", cluster_size)
 print("threshold_size:", threshold_size)
@@ -110,9 +115,7 @@ print(
     "Number of attacker controlled single validators:",
     val_shares_sample / val_shares_all * num_of_validators,
 )
-single_val_attacker_relative = (
-    val_shares_sample / val_shares_all * num_of_validators / num_of_validators
-)
+
 print(
     "Number of attacker controlled single validators %:",
     single_val_attacker_relative,
@@ -121,7 +124,7 @@ print("------------------------------------------------")
 print("Number of attacker controlled validator clusters:", controlled_clusters)
 print(
     "Number of attacker controlled validator clusters %:",
-    controlled_clusters / num_of_validators,
+    val_clusters_attacker_relative,
 )
 print("------------------------------------------------")
 print(
