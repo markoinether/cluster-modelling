@@ -11,6 +11,10 @@ You can run the scrips using python. You may need to install the necessary libra
 
 Check the assciated readme with the same for the script you are attempting run.   
 
-## License
+## License and attribution
 
-This analytical report and the associated code in this repository are available under the BB CY license.
+**Original author: Marko Zelman (markoinether), 2024.**
+
+The Python models, [research report](cluster_modeling.md) and charts are available under the [Apache License 2.0](LICENSE). You may reuse and modify them, including commercially.
+
+When redistributing the work, include the license. If you distribute a derivative work, identify modified files and preserve the applicable credit from [NOTICE](NOTICE) as described in section 4 of the license.
